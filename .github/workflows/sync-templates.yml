@@ -1,0 +1,15 @@
+name: Sync Templates
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * *"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: |
+          echo "Template sync is intentionally not implemented yet."
+          echo "Future work: pull canonical templates from github.com/pyaichatbot/multiagent-cli and open a PR."

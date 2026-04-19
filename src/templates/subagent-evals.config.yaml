@@ -1,0 +1,16 @@
+discovery:
+  roots:
+    - .claude/agents
+    - .codex/agents
+  globs:
+    - "**/*.md"
+  format: auto
+runtime:
+  runner: command-runner
+  command: node
+  args:
+    - ./scripts/example-runner.mjs
+outputs:
+  json: out/results.json
+  junit: out/results.junit.xml
+  html: out/report.html

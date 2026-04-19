@@ -1,0 +1,28 @@
+{
+  "name": "@subagent-evals/plugin-multiagent",
+  "version": "0.1.0",
+  "peerDependencies": {
+    "subagent-evals": "^0.5.0"
+  },
+  "supports": [
+    "claude-code",
+    "codex"
+  ],
+  "templates": {
+    "claude": "src/templates/claude",
+    "codex": "src/templates/codex",
+    "cases": "src/templates/cases",
+    "config": "src/templates/subagent-evals.config.yaml"
+  },
+  "writes": [
+    ".claude/agents/**",
+    ".claude/commands/**",
+    ".claude/settings.json",
+    ".codex/agents/**",
+    "AGENTS.md",
+    "cases/**",
+    "subagent-evals.config.yaml",
+    "subagent-evals.plugin-multiagent.yaml",
+    ".subagent-evals-plugin-multiagent/state.json"
+  ]
+}
